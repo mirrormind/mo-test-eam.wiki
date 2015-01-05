@@ -24,8 +24,8 @@ I will be demonstrating it with my preferred tools - you are free to use any of 
 
 ***
 
-### Connecting to GitHub repository with EGit
-For this tutorial we'll install the EGit plugin which lets you use Git directly from Eclipse.
+### Connecting to Git repository with EGit
+For this section, we'll install the EGit plugin which lets you use Git directly from Eclipse. Alternatively you can install the official Git application suite if you'd prefer the dedicated experience.
 
 1. Open Eclipse.
 2. Go to "Help > Eclipse Marketplace..." and search for "EGit". "EGit - Git Team Provider 3.6.0" by Eclipse.org should be the first result returned.
@@ -42,8 +42,23 @@ Next, we'll connect to the repository using EGit.
 ***
 
 ### Running the web app on Tomcat
-After following all the steps above, you should now have all the latest files and be able to run our application on your local webserver.
+After following the steps to install Tomcat, Eclipse and download our project from Git, you should be able to run our application straight away on your local webserver.
 
 1. Start your local web server by going to the Server window, right click "Tomcat v8.0" and click Start.
 2. Open the web page file by going to Project Explorer window and navigate to "mo-test-eam > WebContent > TestPage.html". Double click the HTML file to open it.
-3. Finally, click the play button in the toolbar or hit "Alt + Shift + X, R" to run the file on the server. It should open up in Eclipse's browser.
+3. Finally, click the play button in the toolbar (or hit Alt + Shift + X + R) to run the file on the server. It should open up in Eclipse's own browser.
+
+Note that sometimes you may need to restart the server if changes to a file hasn't appeared (Server window > right click the Tomcat server > Restart). Also remember to refresh the browser as it is cached.
+
+***
+
+### Pushing changes to Git
+To be authenticated to push changes to the online repository, you will need to add my SSH key - please ask me directly to give you the SSH key and passphrase. However, if you just want to view the code without making changes then the following steps are not necessary.
+
+1. With Eclipse opened, go to "Help > Preferences" and search for "SSH2".
+2. Click "Add Private Key" and select the file that I gave you.
+3. Click OK.
+
+Next we'll push the changes.
+
+1. Ask Bryant
