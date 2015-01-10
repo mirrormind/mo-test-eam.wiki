@@ -1,9 +1,8 @@
 # Setting up and using your Dev environment
-This page will cover how to set up your developer environment with a repository. 
+This page will cover how to set up your developer environment. 
 I will be demonstrating it with my preferred tools - you are free to use any of your own as long as you can solve your own issues.
 
 ***
-
 
 ### Installing Eclipse IDE
 1. Go to [eclipse.org](https://www.eclipse.org/downloads/) and download "Eclipse IDE for JEE Developers" (Luna 4.4.1)
@@ -46,9 +45,9 @@ After following the steps to install Tomcat, Eclipse and download our project fr
 
 1. Start your local web server by going to the Server window, right click "Tomcat v8.0" and click Start.
 2. Open the web page file by going to Project Explorer window and navigate to "mo-test-eam > WebContent > TestPage.html". Double click the HTML file to open it.
-3. Finally, click the play button in the toolbar (or hit Alt + Shift + X + R) to run the file on the server. It should open up in Eclipse's own browser.
+3. Finally, click the play button in the toolbar (Alt + Shift + X + R) to run the file on the server. It should open up in Eclipse's own browser.
 
-Note that sometimes you may need to restart the server if changes to a file hasn't appeared (Server window > right click the Tomcat server > Restart). Also remember to refresh the browser as it is cached.
+Note that when you have made a code change, you will need to refresh the browser page as it is cached. In some rare instances, you may need to publish or restart the server (Server window > right click the Tomcat server > Publish/Restart).
 
 ***
 
@@ -59,6 +58,16 @@ To be authenticated to push changes to the online repository, you will need to a
 2. Click "Add Private Key" and select the file that I gave you.
 3. Click OK.
 
-Next we'll push the changes.
+Next we'll push the changes to the online repository (not commit, which sends your changes to the offline, local repo on your machine). In these steps somewhere, **MAKE SURE you send it to the right stream/branch** (at this point in time we only have the Master branch since I haven't set up more yet). We don't want to override our working app in favor for the latest and greatest but broken code.
 
-1. Ask Bryant
+1. Right click "mo-test-eam" project > Team > Push to upstream
+2. Enter a comment explaining what you have added or removed. Make sure you do this so we can easily track changes in case something goes wrong and we need to back it out.
+3. Check the files that you want to upload.
+4. Hit Finish. It will process and upload your changes, then show a summary page when it's done.
+
+***
+
+### Installing MySQL database, and MySQL Connector (WIP ... may use Oracle DB instead ...)
+We'll be storing our app data on a "remote" database. MySQL Connector should also be installed onto Eclipse so that we can send queries for reading and writing onto the database.
+
+1. Download [MySQL](https://dev.mysql.com/downloads/windows/installer/) and follow the prompts to install it.
