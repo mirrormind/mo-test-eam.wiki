@@ -67,7 +67,22 @@ Next we'll push the changes to the online repository (not commit, which sends yo
 
 ***
 
-### Installing MySQL database, and MySQL Connector (WIP ... may use Oracle DB instead ...)
-We'll be storing our app data on a "remote" database. MySQL Connector should also be installed onto Eclipse so that we can send queries for reading and writing onto the database.
+### Installing MySQL database, and MySQL Connector
+We'll be storing some of our data in a MySQL database server which you will install on your local PC. We will also install MySQL Connector so that we can use Eclipse to manage and communicate with the database.
 
-1. Download [MySQL](https://dev.mysql.com/downloads/windows/installer/) and follow the prompts to install it.
+1. Download [MySQL](https://dev.mysql.com/downloads/installer/) and follow the prompts to install MySQL Server (version 5.6.22) with default options. 
+2. Before you finish with MySQL, ensure that you configure the server and have it running. Take note of the password that you set for the root user as we will need it when connecting to Eclipse.
+
+Now we'll import the MySQL Connector library to Eclipse so that Eclipse can communicate with the database.
+
+1. Download [MySQL Connector](https://dev.mysql.com/downloads/connector/j/) and unzip it to a safe place.
+2. Open Eclipse and go to Window > Show View > Data Source Explorer.
+3. In that window, right click on Database Connections > New.
+4. Select "MySQL" and give it a name like "MySQL DB". Hit Next.
+5. Click on the icon next to the dropdown menu which says "New Driver Definition".
+6. In Name/Type tab, select MySQL JDBC Driver version 5.1.
+7. In Jar LIst tab, clear all drivers and then add "mysql-connector-java-5.1.34-bin.jar" which can be found in the zip you downloaded in step 1.
+8. In Properties tab, set the Connection URL to "jdbc:mysql://localhost:3306/test" and the Password field to the one you entered when installing MySQL. Hit Finish.
+9. You should now be able to do a test which will say that you have successfully connected to your server.
+
+TODO have a repository for db scripts
