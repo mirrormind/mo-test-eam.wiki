@@ -88,3 +88,11 @@ Now we'll import the MySQL Connector library to Eclipse so that Eclipse can comm
 7. In Jar List tab, clear all drivers and then add "mysql-connector-java-5.1.34-bin.jar" which can be found in the zip you downloaded in step 1.
 8. In Properties tab, set the Connection URL to "jdbc:mysql://localhost:3306/test" and the Password field to the one you entered when installing MySQL. Hit Finish.
 9. You should now be able to successfully ping the database via Eclipse's Data Source Explorer window.
+
+Finally, you should enable multiple line queries in a single script file.
+
+1. Go to "Data Source Explorer window > Database Connections"
+2. Right click your database and select Properties.
+3. Go to "Driver Properties > Operational tab".
+4. Add this additional property: "allowMultipleQueries=true"
+5. Hit OK and restart your connection to the database.
