@@ -20,4 +20,5 @@ If you're also looking to participate in any kind of development efforts, you sh
 * Wiki: [Setting up and using your Dev environment](https://github.com/mirrormind/mo-test-eam/wiki/Setting-up-and-using-your-Dev-environment)
 * Wiki: [Eclipse code formatting](https://github.com/mirrormind/mo-test-eam/wiki/Eclipse-code-formatting)
 * Wiki: System architecture
-* [Issues](https://github.com/mirrormind/mo-test-eam/issues) (have a look through to get an idea of our plans; maybe assign yourself a work item of your interest)
+* [Milestones](https://github.com/mirrormind/mo-test-eam/milestones) - check out what we plan to do in the long run
+* [Issues](https://github.com/mirrormind/mo-test-eam/issues) - have a look through to get an idea of our immediate goals; maybe assign yourself a work item of your interest
