@@ -5,12 +5,17 @@ I will be demonstrating it with my preferred tools - you are free to use any of 
 ***
 
 ### Installing Eclipse IDE
+First we'll install the Java Development Kit (JDK) which lets you develop Java applications.
+
+1. Go to [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and download "Java SE JDK" (8u25)
+2. Install your JDK and follow the instructions.
+
+We'll then grab the Eclipse IDE.
+
 1. Go to [eclipse.org](https://www.eclipse.org/downloads/) and download "Eclipse IDE for JEE Developers" (Luna 4.4.1)
-2. Unzip and install the package.
-3. Go to [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and download "Java SE JDK" (8u25)
-4. Install your JDK and follow the instructions.
-5. Open Eclipse. If this is your first time, it should prompt you to make a workspace otherwise go to "File > Switch Workspace > Other..."
-6. Name your workspace something like "C:\Users\mirrormind\workspaces\mo-test-eam" and hit OK.
+2. Unzip the package. Since Eclipse doesn't have an installer it should work out-of-the-box, provided you have successfully installed a JRE or JDK (if Eclipse still doesn't see the JDK, you might need to set your operating system's PATH Environment Variable).
+3. Open Eclipse. If this is your first time, it should prompt you to make a workspace otherwise go to "File > Switch Workspace > Other..."
+4. Name your workspace something like "C:\Users\mirrormind\workspaces\mo-test-eam" and hit OK.
 
 ***
 
@@ -86,10 +91,10 @@ Now we'll import the MySQL Connector library to Eclipse so that Eclipse can comm
 5. Click on the icon next to the dropdown menu which says "New Driver Definition".
 6. In Name/Type tab, select MySQL JDBC Driver version 5.1.
 7. In Jar List tab, clear all drivers and then add "mysql-connector-java-5.1.34-bin.jar" which can be found in the zip you downloaded in step 1.
-8. In Properties tab, set the Connection URL to "jdbc:mysql://localhost:3306/test" and the Password field to the one you entered when installing MySQL. Hit Finish.
+8. In Properties tab, set the Connection URL to "jdbc:mysql://localhost:3306/test" ("test" is the name of your database) and the Password field to the one you entered when installing MySQL. Hit Finish.
 9. You should now be able to successfully ping the database via Eclipse's Data Source Explorer window.
 
-Finally, you should enable multiple line queries in a single script file.
+Finally, you should enable multiple line queries in a single script file. (Note that multi-line queries may be depreciated in code since it's generally not platform portable)
 
 1. Go to "Data Source Explorer window > Database Connections"
 2. Right click your database and select Properties.
