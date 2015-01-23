@@ -2,12 +2,12 @@
 This page will cover how to set up your developer environment. 
 I will be demonstrating it with my preferred tools - you are free to use any of your own as long as you can solve your own issues.
 
-* [Installing Eclipse IDE](#Installing-Eclipse-IDE)
-* [Installing Tomcat webserver with Eclipse](#Installing-Tomcat-webserver-with-Eclipse)
-* [Connecting to Git repository with EGit](#Connecting-to-Git-repository-with-EGit)
-* [Running the web app on Tomcat](#Running-the-web-app-on-Tomcat)
-* [Pushing changes to Git](#Pushing-changes-to-Git)
-* [Installing MySQL database, and MySQL Connector](#Installing-MySQL-database,-and-MySQL-Connector)
+* [Installing Eclipse IDE](#installing-eclipse-ide)
+* [Installing Tomcat webserver with Eclipse](#installing-tomcat-webserver-with-eclipse)
+* [Connecting to Git repository with EGit](#connecting-to-git-repository-with-egit)
+* [Running the web app on Tomcat](#running-the-web-app-on-tomcat)
+* [Pushing changes to Git](#pushing-changes-to-git)
+* [Installing MySQL database, and MySQL Connector](#installing-mysql-database-and-mysql-connector)
 
 ***
 
