@@ -82,8 +82,8 @@ Next we'll push the changes to the online repository (not commit, which sends yo
 ### Installing MySQL database, and MySQL Connector
 We'll be storing some of our data in a MySQL database server which you will install on your local PC. We will also install MySQL Connector so that we can use Eclipse to manage and communicate with the database.
 
-1. Download [MySQL](https://dev.mysql.com/downloads/installer/) and follow the prompts to install MySQL Server (version 5.6.22) with default options. 
-2. Before you finish with MySQL, ensure that you configure the server and have it running. Take note of the password that you set for the root user as we will need it when connecting to Eclipse.
+1. Download [MySQL](https://dev.mysql.com/downloads/installer/) and follow the prompts to install MySQL Server (version 5.6.22) with default options (server only, as a developer machine). 
+2. Before you finish with MySQL, ensure that you set a password to the root user of the server and also have the server running. We will need this password when connecting to the database via Eclipse.
 
 Note: 
 * To start your server, run "E:\MySQL\MySQL Server 5.6\bin\mysqld"
