@@ -47,7 +47,7 @@ Next, we'll connect to the repository using EGit.
 1. With Eclipse opened, go to "File > Import" and select "Projects from Git"
 2. Choose "Clone URI" as the repository source and hit Next
 3. Enter "https://github.com/mirrormind/mo-test-eam.git" as the URI and hit Next.
-4. For now, select the "master" branch and hit Next twice.
+4. For now, select the "RandomTests" branch and hit Next twice (you may select other branches but don't pick  master - we want to absolutely make sure our good backup is not overridden by mistake!).
 5. For now, select the "mo-test-eam" project and hit Finish.
 
 ***
@@ -70,9 +70,9 @@ To be authenticated to push changes to the online repository, you will need to a
 2. Click "Add Private Key" and select the file that I gave you.
 3. Click OK.
 
-Next we'll push the changes to the online repository (not commit, which sends your changes to the offline, local repo on your machine). In these steps somewhere, **MAKE SURE you send it to the right stream/branch** (at this point in time we only have the Master branch since I haven't set up more yet). We don't want to override our working app in favor for the latest and greatest but broken code.
+Next we'll push the changes to the online repository (not commit, which sends your changes to the offline, local repo on your machine). In these steps, **MAKE SURE you send it to the right stream/branch**. We don't want to override our working branch in favor for the latest and greatest but broken code.
 
-1. Right click "mo-test-eam" project > Team > Push to upstream
+1. Right click "mo-test-eam" project > Team > Push to upstream". In the next dialogue, make sure you set the branch to your designated branch (ie. not master)!
 2. Enter a comment explaining what you have added or removed. Make sure you do this so we can easily track changes in case something goes wrong and we need to back it out.
 3. Check the files that you want to upload.
 4. Hit Finish. It will process and upload your changes, then show a summary page when it's done.
